@@ -1,0 +1,72 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+body {
+  background-color: white;
+  font-family: Arial, sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+.container {
+  background: #222;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+  width: 260px;
+}
+.display {
+  background: #444;
+  color: white;
+  font-size: 2rem;
+  padding: 15px;
+  border-radius: 5px;
+  text-align: right;
+  margin-bottom: 15px;
+  user-select: none;
+  height: 50px;
+  overflow-x: auto;
+}
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+button {
+  padding: 17px;
+  font-size: 1.2rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  background-color: #555;
+  color: white;
+  user-select: none;
+  transition: background 0.3s ease;
+}
+.equal {
+  grid-column: span 2;
+}
+button:hover {
+  background-color: #777;
+}
+.clear {
+  background-color: red;
+}
+.clear:hover {
+  background: #ef5350;
+}
+.operator {
+  background-color: rgb(255, 119, 0);
+}
+.operator:hover {
+  background: #ff9800;
+}
+.equal {
+  background-color: rgb(73, 189, 73);
+}
+.equal:hover {
+  background: #66bb6a;
+}
